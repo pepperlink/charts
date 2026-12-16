@@ -550,6 +550,23 @@ entries:
     version: 0.1.30
   faster-whisper:
   - apiVersion: v2
+    appVersion: 3.13.0
+    created: "2026-12-16T11:47:03.829108009Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 3.7.3
+    description: A reimplementation of OpenAI's Whisper model using CTranslate2. Includes
+      Wyoming protocol server.
+    digest: 77a0df296ef6d00ff1d1e5785471246233371964a8aca8214e70aee137344178
+    name: faster-whisper
+    sources:
+    - https://github.com/linuxserver/docker-faster-whisper
+    type: application
+    urls:
+    - https://github.com/pepperlink/charts/releases/download/faster-whisper-0.2.17/faster-whisper-0.2.17.tgz
+    version: 0.2.17
+  - apiVersion: v2
     appVersion: 3.12.0
     created: "2026-12-09T02:51:46.175407558Z"
     dependencies:
@@ -7666,4 +7683,4 @@ entries:
     urls:
     - https://github.com/pepperlink/charts/releases/download/whisper-asr-0.0.1/whisper-asr-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-09T02:51:46.176386012Z"
+generated: "2026-12-16T11:47:03.829530924Z"
